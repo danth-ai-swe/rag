@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/drop-rag" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/multi-agents-design-patterns" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/protonx-agent-01-class" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/retrieval-backend-with-rag" vcs="Git" />
+  </component>
+</project>
